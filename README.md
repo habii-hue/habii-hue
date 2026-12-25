@@ -4,7 +4,7 @@
   <img src="https://readme-typing-svg.herokuapp.com?font=Inter&weight=800&size=36&pause=1000&color=4F46E5&center=true&vCenter=true&width=500&lines=Harvey+Buenaventura;CS+Student+%26+Developer" alt="Typing SVG" />
 </a>
 
-<h3>3rd Year BS Computer Science @ PUP Manila · Cum Laude Standing (CGPA 1.38 / 1.00)</h3>
+<h3>3rd Year BS Computer Science @ PUP Manila</h3>
 
 <p>
   <img src="https://img.shields.io/badge/PUP_Manila-BSCS-7a0000?style=for-the-badge&logo=codeforces&logoColor=white" alt="PUP BSCS">
